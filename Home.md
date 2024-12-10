@@ -108,6 +108,7 @@ if _name_ == "_main_":
     for i in range(len(documents)):
         for j in range(i + 1, len(documents)):
             print(f"Document {i + 1} vs Document {j + 1}: {similarity_scores
+
         </section>
         <section id="contact">
             <h2>Contact Me</h2>
