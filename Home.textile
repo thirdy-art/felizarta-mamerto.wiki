@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mamerto Felizarta Portfolio</title>
+    <title>Mamerto Felizarta Space</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -56,7 +56,8 @@
         <p>Welcome to my digital portfolio</p>
     </header>
     <nav>
-        <a href="#about">About Me</a>
+        <a href="#Home">Home</a>
+        <a href="#authobiography">Autobiography</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
     </nav>
@@ -74,11 +75,17 @@
         </section>
         <section id="contact">
             <h2>Contact Me</h2>
-            <p>Email: <a href="mailto:mamerto@example.com">mamerto@example.com</a></p>
+            <p>Email: <a href="mailto:mertfelizarta17@gmail.com@example.com">mertfekizarta17@example.com</a></p>
         </section>
     </main>
     <footer>
-        <p>&copy; 2024 Mamerto Felizarta. All rights reserved.</p>
+        <p>&copy; 
+Sorsogon College of Criminology Inc.
+3928 Rizal St. Sorsogon City, Sorsogon
+S.Y. 2024-2025
+Author:Mamerto Felizarta
+Year and Section: II- Alpha
+All rights reserved.</p>
     </footer>
 </body>
 </html>
